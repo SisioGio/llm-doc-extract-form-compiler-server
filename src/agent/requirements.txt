@@ -1,0 +1,5 @@
+bcrypt
+PyJWT
+python-dotenv
+pypdf
+cryptography==45.0.3

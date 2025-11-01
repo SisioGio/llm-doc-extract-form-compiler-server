@@ -1,0 +1,4382 @@
+[
+    {
+        "id": "Protocollo",
+        "type": "text",
+        "nome": "Protocollo",
+        "comment": ""
+    },
+    {
+        "id": "n_5",
+        "type": "text",
+        "nome": "numero civico",
+        "comment": ""
+    },
+    {
+        "id": "scala",
+        "type": "text",
+        "nome": "scala",
+        "comment": ""
+    },
+    {
+        "id": "piano",
+        "type": "text",
+        "nome": "piano",
+        "comment": ""
+    },
+    {
+        "id": "interno",
+        "type": "text",
+        "nome": "interno",
+        "comment": ""
+    },
+    {
+        "id": "sub",
+        "type": "text",
+        "nome": "sub",
+        "comment": ""
+    },
+    {
+        "id": "n_6",
+        "type": "text",
+        "nome": "numero",
+        "comment": ""
+    },
+    {
+        "id": "n_7",
+        "type": "text",
+        "nome": "numero",
+        "comment": ""
+    },
+    {
+        "id": "n_8",
+        "type": "text",
+        "nome": "numero",
+        "comment": ""
+    },
+    {
+        "id": "n_9",
+        "type": "text",
+        "nome": "numero",
+        "comment": ""
+    },
+    {
+        "id": "n_10",
+        "type": "text",
+        "nome": "numero",
+        "comment": ""
+    },
+    {
+        "id": "n_11",
+        "type": "text",
+        "nome": "numero",
+        "comment": ""
+    },
+    {
+        "id": "n_12",
+        "type": "text",
+        "nome": "numero",
+        "comment": ""
+    },
+    {
+        "id": "specificare i vincoli in oggetto 1",
+        "type": "text",
+        "nome": "specificare i vincoli in oggetto",
+        "comment": ""
+    },
+    {
+        "id": "specificare i vincoli in oggetto 2",
+        "type": "text",
+        "nome": "specificare i vincoli in oggetto",
+        "comment": ""
+    },
+    {
+        "id": "specificare i vincoli in oggetto 3",
+        "type": "text",
+        "nome": "specificare i vincoli in oggetto",
+        "comment": ""
+    },
+    {
+        "id": "specificare i vincoli in oggetto 4",
+        "type": "text",
+        "nome": "specificare i vincoli in oggetto",
+        "comment": ""
+    },
+    {
+        "id": "specificare i vincoli in oggetto 1_2",
+        "type": "text",
+        "nome": "specificare i vincoli in oggetto",
+        "comment": ""
+    },
+    {
+        "id": "specificare i vincoli in oggetto 2_2",
+        "type": "text",
+        "nome": "specificare i vincoli in oggetto",
+        "comment": ""
+    },
+    {
+        "id": "specificare i vincoli in oggetto 3_2",
+        "type": "text",
+        "nome": "specificare i vincoli in oggetto",
+        "comment": ""
+    },
+    {
+        "id": "specificare i vincoli in oggetto 4_2",
+        "type": "text",
+        "nome": "specificare i vincoli in oggetto",
+        "comment": ""
+    },
+    {
+        "id": "stato_3",
+        "type": "text",
+        "nome": "stato",
+        "comment": ""
+    },
+    {
+        "id": "stato_4",
+        "type": "text",
+        "nome": "stato",
+        "comment": ""
+    },
+    {
+        "id": "n_14",
+        "type": "text",
+        "nome": "numero",
+        "comment": ""
+    },
+    {
+        "id": "stato_5",
+        "type": "text",
+        "nome": "stato",
+        "comment": ""
+    },
+    {
+        "id": "stato_6",
+        "type": "text",
+        "nome": "stato",
+        "comment": ""
+    },
+    {
+        "id": "n_15",
+        "type": "text",
+        "nome": "numero",
+        "comment": ""
+    },
+    {
+        "id": "stato_7",
+        "type": "text",
+        "nome": "stato",
+        "comment": ""
+    },
+    {
+        "id": "stato_8",
+        "type": "text",
+        "nome": "stato",
+        "comment": ""
+    },
+    {
+        "id": "n_16",
+        "type": "text",
+        "nome": "n",
+        "comment": ""
+    },
+    {
+        "id": "Ragione sociale",
+        "type": "text",
+        "nome": "Ragione sociale",
+        "comment": ""
+    },
+    {
+        "id": "Ragione sociale_2",
+        "type": "text",
+        "nome": "Ragione sociale",
+        "comment": ""
+    },
+    {
+        "id": "PIP",
+        "type": "text",
+        "nome": "P.I.P",
+        "comment": ""
+    },
+    {
+        "id": "PEEP",
+        "type": "text",
+        "nome": "P.E.E.P.",
+        "comment": ""
+    },
+    {
+        "id": "ALTRO",
+        "type": "text",
+        "nome": "Altro",
+        "comment": ""
+    },
+    {
+        "id": "Titolare SUAPSUE di_2",
+        "type": "text",
+        "nome": "Titolare: SUAP/SUE di",
+        "comment": ""
+    },
+    {
+        "id": "Comune",
+        "type": "text",
+        "nome": "Comune",
+        "comment": ""
+    },
+    {
+        "id": "Pratica edilizia",
+        "type": "text",
+        "nome": "Pratica edilizia",
+        "comment": ""
+    },
+    {
+        "id": "Data pratica",
+        "type": "text",
+        "nome": "Data pratica",
+        "comment": ""
+    },
+    {
+        "id": "PEC o Posta elettronica",
+        "type": "text",
+        "nome": "PEC / Posta elettronica",
+        "comment": ""
+    },
+    {
+        "id": "Nome e Cognome del Titolare",
+        "type": "text",
+        "nome": "Nome e Cognome del Titolare",
+        "comment": ""
+    },
+    {
+        "id": "Stato_1",
+        "type": "text",
+        "nome": "Stato_1",
+        "comment": ""
+    },
+    {
+        "id": "Stato_2",
+        "type": "text",
+        "nome": "Stato_2",
+        "comment": ""
+    },
+    {
+        "id": "Indirizzo del Titolare",
+        "type": "text",
+        "nome": "Indirizzo del Titolare",
+        "comment": ""
+    },
+    {
+        "id": "Telefono fisso/cellulare",
+        "type": "text",
+        "nome": "Telefono fisso/cellulare",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_1",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_2",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Mansione",
+        "type": "text",
+        "nome": "Specificare la mansione all'interno della ditta/azienda",
+        "comment": ""
+    },
+    {
+        "id": "Nome ditta/azienda",
+        "type": "text",
+        "nome": "Nome ditta/azienda",
+        "comment": ""
+    },
+    {
+        "id": "C",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "F",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "/P",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "IVA della ditta/azienda",
+        "type": "text",
+        "nome": "C.F./P.IVA della ditta/azienda",
+        "comment": ""
+    },
+    {
+        "id": "IVA della ditta/azienda_2",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Numero civico",
+        "type": "text",
+        "nome": "Numero civico",
+        "comment": ""
+    },
+    {
+        "id": "continua Indirizzo ditta/azienda",
+        "type": "text",
+        "nome": "...continuare a scrivere qui l'indirizzo della ditta/azienda in caso di mancanza di spazio",
+        "comment": ""
+    },
+    {
+        "id": "Pec/Posta Elettronica ditta",
+        "type": "text",
+        "nome": "Pec/Posta Elettronica ditta",
+        "comment": ""
+    },
+    {
+        "id": "Telefono fisso/cellulare ditta",
+        "type": "text",
+        "nome": "Telefono fisso/cellulare ditta",
+        "comment": ""
+    },
+    {
+        "id": "Interventi soggetti a SCIA",
+        "type": "text",
+        "nome": "Interventi soggetti a SCIA",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_4",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_5",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_3",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_6",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_7",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_8",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_9",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Densit\u00e0 edilizia",
+        "type": "text",
+        "nome": "Densit\u00e0 edilizia",
+        "comment": ""
+    },
+    {
+        "id": "Altezza",
+        "type": "text",
+        "nome": "Altezza",
+        "comment": ""
+    },
+    {
+        "id": "Distanza fabbricati",
+        "type": "text",
+        "nome": "Distanza fabbricati",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_10",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_11",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_12",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_13",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "n_1",
+        "type": "text",
+        "nome": "numero",
+        "comment": ""
+    },
+    {
+        "id": "n_2",
+        "type": "text",
+        "nome": "numero",
+        "comment": ""
+    },
+    {
+        "id": "n_3",
+        "type": "text",
+        "nome": "numero",
+        "comment": ""
+    },
+    {
+        "id": "Data a",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "5",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "1",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "2",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "3",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Titolo",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_15",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_14",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Ubicazione immobile",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "CAP_ditta",
+        "type": "text",
+        "nome": "CAP",
+        "comment": ""
+    },
+    {
+        "id": "CAP_immobile",
+        "type": "text",
+        "nome": "CAP",
+        "comment": ""
+    },
+    {
+        "id": "numero foglio",
+        "type": "text",
+        "nome": "numero foglio",
+        "comment": ""
+    },
+    {
+        "id": "mappa",
+        "type": "text",
+        "nome": "mappa",
+        "comment": ""
+    },
+    {
+        "id": "sezione",
+        "type": "text",
+        "nome": "sezione",
+        "comment": ""
+    },
+    {
+        "id": "sezione urbana",
+        "type": "text",
+        "nome": "sezione urbana",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_16",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_17",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Destinazione d'uso",
+        "type": "text",
+        "nome": "Destinazione d'uso",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_18",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_19",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_20",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_21",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "descrizione lavori_1",
+        "type": "text",
+        "nome": "descrizione lavori (max 400 caratteri)",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_22",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_23",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_24",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_25",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_26",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Data f",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "2",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "(1-2)",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "1",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "2",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "3",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "4",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "5",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "6",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "7",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "8",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "9",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_27",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_28",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_29",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_30",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_31",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_32",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_33",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_34",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "n_13",
+        "type": "text",
+        "nome": "numero",
+        "comment": ""
+    },
+    {
+        "id": "altro",
+        "type": "text",
+        "nome": "altro",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_35",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_36",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Riferimento normativo",
+        "type": "text",
+        "nome": "Riferimento normativo",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_37",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_38",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_39",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_40",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_41",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_42",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_43",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_44",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_45",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_46",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_47",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_48",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_49",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_50",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_51",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_52",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_53",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_60",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_62",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_63",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_61",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_54",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_55",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_56",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_57",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_58",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_59",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_64",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_65",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_66",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_67",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_68",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_69",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_70",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_71",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_72",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_73",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_82",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_83",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_84",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_85",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "rilasciato da",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_86",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_87",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_88",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_89",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_74",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_75",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_76",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_77",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_78",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_79",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_80",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_81",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_90",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_91",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_92",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_93",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_94",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_95",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_96",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_97",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_98",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_99",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_100",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_101",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_102",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_103",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_104",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_105",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_106",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_107",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_108",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_109",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_110",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_111",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_112",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_113",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_114",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_115",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_116",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_117",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_118",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_119",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_120",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_121",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_122",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_123",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_124",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_125",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_126",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_127",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_128",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_129",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_130",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_131",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Firma_1",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Firma_2",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Codice Fiscale del Titolare",
+        "type": "text",
+        "nome": "Codice Fiscale del Titolare",
+        "comment": ""
+    },
+    {
+        "id": "Luogo di nascita_2",
+        "type": "text",
+        "nome": "Luogo di nascita",
+        "comment": ""
+    },
+    {
+        "id": "Prov_1",
+        "type": "text",
+        "nome": "Provincia di nascita",
+        "comment": ""
+    },
+    {
+        "id": "Prov_2",
+        "type": "text",
+        "nome": "Provincia di residenza",
+        "comment": ""
+    },
+    {
+        "id": "Data di nascita",
+        "type": "text",
+        "nome": "Formato ggmmaaaa",
+        "comment": ""
+    },
+    {
+        "id": "Luogo di residenza",
+        "type": "text",
+        "nome": "Luogo di residenza",
+        "comment": ""
+    },
+    {
+        "id": "Prov_6",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Luogo di residenza_2",
+        "type": "text",
+        "nome": "Luogo di residenza",
+        "comment": ""
+    },
+    {
+        "id": "Codice Fiscale del Titolare_2",
+        "type": "text",
+        "nome": "Codice Fiscale del Titolare",
+        "comment": ""
+    },
+    {
+        "id": "Luogo di nascita_3",
+        "type": "text",
+        "nome": "Luogo di nascita",
+        "comment": ""
+    },
+    {
+        "id": "Prov_5",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Data di nascita_2",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Luogo di residenza_3",
+        "type": "text",
+        "nome": "Luogo di residenza",
+        "comment": ""
+    },
+    {
+        "id": "Prov_8",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Codice Fiscale del Titolare_3",
+        "type": "text",
+        "nome": "Codice Fiscale del Titolare",
+        "comment": ""
+    },
+    {
+        "id": "Codice Fiscale del Titolare_4",
+        "type": "text",
+        "nome": "Codice Fiscale del Titolare",
+        "comment": ""
+    },
+    {
+        "id": "Luogo di nascita_4",
+        "type": "text",
+        "nome": "Luogo di nascita",
+        "comment": ""
+    },
+    {
+        "id": "Prov_7",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Data di nascita_3",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Luogo di residenza_4",
+        "type": "text",
+        "nome": "Luogo di residenza",
+        "comment": ""
+    },
+    {
+        "id": "Prov_9",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Indirizzo_4",
+        "type": "text",
+        "nome": "Indirizzo",
+        "comment": ""
+    },
+    {
+        "id": "CAP_3",
+        "type": "text",
+        "nome": "CAP",
+        "comment": ""
+    },
+    {
+        "id": "Prov_10",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Data di nascita_4",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "CAP_4",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Firma per accettazione incarico",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Firma per accettazione incarico_2",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_132",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_133",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Luogo di nascita_6",
+        "type": "text",
+        "nome": "Luogo di nascita",
+        "comment": ""
+    },
+    {
+        "id": "Prov_14",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "stato_12",
+        "type": "text",
+        "nome": "stato",
+        "comment": ""
+    },
+    {
+        "id": "Luogo di residenza_6",
+        "type": "text",
+        "nome": "Luogo di residenza",
+        "comment": ""
+    },
+    {
+        "id": "Prov_15",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "stato_13",
+        "type": "text",
+        "nome": "stato",
+        "comment": ""
+    },
+    {
+        "id": "Firma per accettazione incarico_3",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Codice Fiscale DLOS",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Ordine/collegio_3",
+        "type": "text",
+        "nome": "Ordine/colleggio",
+        "comment": ""
+    },
+    {
+        "id": "Sede Ordine/collegio_3",
+        "type": "text",
+        "nome": "Sede Ordine/collegio",
+        "comment": ""
+    },
+    {
+        "id": "Numero Ordine/Collegio_3",
+        "type": "text",
+        "nome": "Numero Ordine/Collegio",
+        "comment": ""
+    },
+    {
+        "id": "Telefono_3",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Fax_3",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Cellulare_3",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Prov_20",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "stato_18",
+        "type": "text",
+        "nome": "stato",
+        "comment": ""
+    },
+    {
+        "id": "Prov_21",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "stato_19",
+        "type": "text",
+        "nome": "stato",
+        "comment": ""
+    },
+    {
+        "id": "n_23",
+        "type": "text",
+        "nome": "numero",
+        "comment": ""
+    },
+    {
+        "id": "Prov_22",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "stato_20",
+        "type": "text",
+        "nome": "stato",
+        "comment": ""
+    },
+    {
+        "id": "Indirizzo Studio_4",
+        "type": "text",
+        "nome": "Indirizzo Studio",
+        "comment": ""
+    },
+    {
+        "id": "n_24",
+        "type": "text",
+        "nome": "numero",
+        "comment": ""
+    },
+    {
+        "id": "Firma per accettazione incarico_4",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Codice Fiscale PS",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Luogo di nascita_7",
+        "type": "text",
+        "nome": "Luogo di nascita",
+        "comment": ""
+    },
+    {
+        "id": "Prov_17",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "stato_15",
+        "type": "text",
+        "nome": "stato",
+        "comment": ""
+    },
+    {
+        "id": "Luogo di residenza_7",
+        "type": "text",
+        "nome": "Luogo di residenza",
+        "comment": ""
+    },
+    {
+        "id": "Prov_18",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "stato_16",
+        "type": "text",
+        "nome": "stato",
+        "comment": ""
+    },
+    {
+        "id": "Indirizzo_7",
+        "type": "text",
+        "nome": "Indirizzo",
+        "comment": ""
+    },
+    {
+        "id": "n_21",
+        "type": "text",
+        "nome": "numero",
+        "comment": ""
+    },
+    {
+        "id": "Sede Studio_3",
+        "type": "text",
+        "nome": "Sede Studio",
+        "comment": ""
+    },
+    {
+        "id": "Prov_19",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "stato_17",
+        "type": "text",
+        "nome": "stato",
+        "comment": ""
+    },
+    {
+        "id": "Indirizzo Studio_3",
+        "type": "text",
+        "nome": "Indirizzo Studio",
+        "comment": ""
+    },
+    {
+        "id": "n_22",
+        "type": "text",
+        "nome": "numero",
+        "comment": ""
+    },
+    {
+        "id": "Luogo di nascita_8",
+        "type": "text",
+        "nome": "Luogo di nascita",
+        "comment": ""
+    },
+    {
+        "id": "Prov_23",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Luogo di nascita_9",
+        "type": "text",
+        "nome": "Luogo di nascita",
+        "comment": ""
+    },
+    {
+        "id": "stato_21",
+        "type": "text",
+        "nome": "stato",
+        "comment": ""
+    },
+    {
+        "id": "Luogo di residenza_8",
+        "type": "text",
+        "nome": "Luogo di residenza",
+        "comment": ""
+    },
+    {
+        "id": "Luogo di residenza_9",
+        "type": "text",
+        "nome": "Luogo di residenza",
+        "comment": ""
+    },
+    {
+        "id": "Prov_24",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "stato_22",
+        "type": "text",
+        "nome": "stato",
+        "comment": ""
+    },
+    {
+        "id": "n_25",
+        "type": "text",
+        "nome": "numero",
+        "comment": ""
+    },
+    {
+        "id": "Sede Studio_4",
+        "type": "text",
+        "nome": "Sede Studio",
+        "comment": ""
+    },
+    {
+        "id": "stato_23",
+        "type": "text",
+        "nome": "stato",
+        "comment": ""
+    },
+    {
+        "id": "Indirizzo Studio_5",
+        "type": "text",
+        "nome": "Indirizzo Studio",
+        "comment": ""
+    },
+    {
+        "id": "Ordine/collegio_4",
+        "type": "text",
+        "nome": "Ordine/colleggio",
+        "comment": ""
+    },
+    {
+        "id": "Sede Ordine/collegio_4",
+        "type": "text",
+        "nome": "Sede Ordine/collegio",
+        "comment": ""
+    },
+    {
+        "id": "Numero Ordine/Collegio_4",
+        "type": "text",
+        "nome": "Numero Ordine/Collegio",
+        "comment": ""
+    },
+    {
+        "id": "Ordine/collegio_5",
+        "type": "text",
+        "nome": "Ordine/colleggio",
+        "comment": ""
+    },
+    {
+        "id": "Sede Ordine/collegio_5",
+        "type": "text",
+        "nome": "Sede Ordine/collegio",
+        "comment": ""
+    },
+    {
+        "id": "Numero Ordine/Collegio_5",
+        "type": "text",
+        "nome": "Numero Ordine/Collegio",
+        "comment": ""
+    },
+    {
+        "id": "Codice Fiscale AT",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Codice Fiscale/P",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "IVA_3",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "IVA_4",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "IVA_5",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "CCIAA_2",
+        "type": "text",
+        "nome": "specificare il luogo della C.C.I.A.A. cui la ditta/azienda \u00e8 iscritta",
+        "comment": ""
+    },
+    {
+        "id": "Prov_25",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "CCIAA",
+        "type": "text",
+        "nome": "specificare il luogo della C.C.I.A.A. cui la ditta/azienda \u00e8 iscritta",
+        "comment": ""
+    },
+    {
+        "id": "Prov_3",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Numero",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Sede ditta/azienda",
+        "type": "text",
+        "nome": "Sede ditta/azienda",
+        "comment": ""
+    },
+    {
+        "id": "Prov_4",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Indirizzo ditta/azienda",
+        "type": "text",
+        "nome": "Indirizzo ditta/azienda",
+        "comment": ""
+    },
+    {
+        "id": "Sede ditta/azienda_2",
+        "type": "text",
+        "nome": "Sede ditta/azienda",
+        "comment": ""
+    },
+    {
+        "id": "n_26",
+        "type": "text",
+        "nome": "numero",
+        "comment": ""
+    },
+    {
+        "id": "n_27",
+        "type": "text",
+        "nome": "numero",
+        "comment": ""
+    },
+    {
+        "id": "Rappresentante legale",
+        "type": "text",
+        "nome": "Rappresentante legale",
+        "comment": ""
+    },
+    {
+        "id": "Estremi abilitazione",
+        "type": "text",
+        "nome": "Estremi abilitazione",
+        "comment": ""
+    },
+    {
+        "id": "Telefono_4",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Fax_4",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Cellulare_4",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Telefono_5",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Fax_5",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Cellulare_5",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Firma per accettazione incarico_5",
+        "type": "text",
+        "nome": "Firma per accettazione incarico",
+        "comment": ""
+    },
+    {
+        "id": "Prov_26",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Numero_2",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Prov_27",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Prov_28",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Data",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Luogo di nascita",
+        "type": "text",
+        "nome": "Luogo di nascita",
+        "comment": ""
+    },
+    {
+        "id": "Indirizzo",
+        "type": "text",
+        "nome": "Indirizzo",
+        "comment": ""
+    },
+    {
+        "id": "Indirizzo_2",
+        "type": "text",
+        "nome": "Indirizzo",
+        "comment": ""
+    },
+    {
+        "id": "Indirizzo_3",
+        "type": "text",
+        "nome": "Indirizzo",
+        "comment": ""
+    },
+    {
+        "id": "Firma per accettazione incarico_6",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_135",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Numero_3",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Prov_29",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "stato_25",
+        "type": "text",
+        "nome": "stato",
+        "comment": ""
+    },
+    {
+        "id": "n_28",
+        "type": "text",
+        "nome": "n",
+        "comment": ""
+    },
+    {
+        "id": "Rappresentante legale_2",
+        "type": "text",
+        "nome": "Rappresentante legale",
+        "comment": ""
+    },
+    {
+        "id": "Luogo di nascita_10",
+        "type": "text",
+        "nome": "Luogo di nascita",
+        "comment": ""
+    },
+    {
+        "id": "Prov_30",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "stato_26",
+        "type": "text",
+        "nome": "stato",
+        "comment": ""
+    },
+    {
+        "id": "Telefono_6",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Fax_6",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Cellulare_6",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Firma per accettazione incarico_7",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_134",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Sede Cassa Edile",
+        "type": "text",
+        "nome": "Sede Cassa Edile",
+        "comment": ""
+    },
+    {
+        "id": "codice cassa",
+        "type": "text",
+        "nome": "codice cassa",
+        "comment": ""
+    },
+    {
+        "id": "Sede INPS",
+        "type": "text",
+        "nome": "Sede INPS",
+        "comment": ""
+    },
+    {
+        "id": "Ragione sociale_3",
+        "type": "text",
+        "nome": "Ragione sociale",
+        "comment": ""
+    },
+    {
+        "id": "Prov_31",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Numero_4",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Prov_32",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "stato_27",
+        "type": "text",
+        "nome": "stato",
+        "comment": ""
+    },
+    {
+        "id": "n_29",
+        "type": "text",
+        "nome": "n",
+        "comment": ""
+    },
+    {
+        "id": "Rappresentante legale_3",
+        "type": "text",
+        "nome": "Rappresentante legale",
+        "comment": ""
+    },
+    {
+        "id": "MatrPos Contr n",
+        "type": "text",
+        "nome": "Matr./Pos. Contr. n",
+        "comment": ""
+    },
+    {
+        "id": "Sede INAIL",
+        "type": "text",
+        "nome": "Sede INAIL",
+        "comment": ""
+    },
+    {
+        "id": "posizione assicurativa territoriale",
+        "type": "text",
+        "nome": "Numero posizione  assicurativa territoriale",
+        "comment": ""
+    },
+    {
+        "id": "Ragione sociale_4",
+        "type": "text",
+        "nome": "Ragione sociale",
+        "comment": ""
+    },
+    {
+        "id": "Prov_34",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Prov_35",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Numero_5",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "n_30",
+        "type": "text",
+        "nome": "numero",
+        "comment": ""
+    },
+    {
+        "id": "Rappresentante legale_4",
+        "type": "text",
+        "nome": "Rappresentante legale",
+        "comment": ""
+    },
+    {
+        "id": "Luogo di nascita_12",
+        "type": "text",
+        "nome": "Luogo di nascita",
+        "comment": ""
+    },
+    {
+        "id": "Prov_36",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "stato_29",
+        "type": "text",
+        "nome": "stato",
+        "comment": ""
+    },
+    {
+        "id": "stato_30",
+        "type": "text",
+        "nome": "stato",
+        "comment": ""
+    },
+    {
+        "id": "Telefono_8",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Fax_8",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Cellulare_8",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Firma per accettazione incarico_8",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Sede Cassa Edile_2",
+        "type": "text",
+        "nome": "Sede Cassa Edile",
+        "comment": ""
+    },
+    {
+        "id": "codice cassa_2",
+        "type": "text",
+        "nome": "codice cassa",
+        "comment": ""
+    },
+    {
+        "id": "Sede INPS_2",
+        "type": "text",
+        "nome": "Sede INPS",
+        "comment": ""
+    },
+    {
+        "id": "MatrPos Contr n_2",
+        "type": "text",
+        "nome": "Matr./Pos. Contr. n",
+        "comment": ""
+    },
+    {
+        "id": "Sede Cassa Edile_3",
+        "type": "text",
+        "nome": "Sede Cassa Edile",
+        "comment": ""
+    },
+    {
+        "id": "codice cassa_3",
+        "type": "text",
+        "nome": "codice cassa",
+        "comment": ""
+    },
+    {
+        "id": "Sede INPS_3",
+        "type": "text",
+        "nome": "Sede INPS",
+        "comment": ""
+    },
+    {
+        "id": "MatrPos Contr n_3",
+        "type": "text",
+        "nome": "Matr./Pos. Contr. n",
+        "comment": ""
+    },
+    {
+        "id": "Firma_3",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Firma_4",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Sede Titolare SUAP/SUE",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Nome e Cognome del Titolare_2",
+        "type": "text",
+        "nome": "Nome e Cognome del Titolare",
+        "comment": ""
+    },
+    {
+        "id": "CAP",
+        "type": "text",
+        "nome": "CAP",
+        "comment": ""
+    },
+    {
+        "id": "CAP_2",
+        "type": "text",
+        "nome": "CAP",
+        "comment": ""
+    },
+    {
+        "id": "n_13bis",
+        "type": "text",
+        "nome": "numero",
+        "comment": ""
+    },
+    {
+        "id": "Nome e Cognome del Titolare_3",
+        "type": "text",
+        "nome": "Cognome e Nome del Titolare",
+        "comment": ""
+    },
+    {
+        "id": "Posta Elettronica",
+        "type": "text",
+        "nome": "PEC/Posta Elettronica",
+        "comment": ""
+    },
+    {
+        "id": "Posta Elettronica_2",
+        "type": "text",
+        "nome": "posta elettronica",
+        "comment": ""
+    },
+    {
+        "id": "Posta Elettronica_3",
+        "type": "text",
+        "nome": "posta elettronica",
+        "comment": ""
+    },
+    {
+        "id": "Nome e Cognome del Titolare_4",
+        "type": "text",
+        "nome": "Cognome e Nome del Titolare",
+        "comment": ""
+    },
+    {
+        "id": "Posta Elettronica_4",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Posta Elettronica_5",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Nome e Cognome del DL",
+        "type": "text",
+        "nome": "Cognome e Nome del DL",
+        "comment": ""
+    },
+    {
+        "id": "Codice Fiscale del DL",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Data di nascita_6",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Nome e Cognome PS",
+        "type": "text",
+        "nome": "Cognome e Nome Progettista Opere Strutturali",
+        "comment": ""
+    },
+    {
+        "id": "Data di nascita_7",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "CAP_9",
+        "type": "text",
+        "nome": "CAP",
+        "comment": ""
+    },
+    {
+        "id": "CAP_10",
+        "type": "text",
+        "nome": "CAP",
+        "comment": ""
+    },
+    {
+        "id": "Posta Elettronica_7",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Nome e Cognome DLOS",
+        "type": "text",
+        "nome": "Cognome e Nome Direttore dei Lavori delle Opere Strutturali",
+        "comment": ""
+    },
+    {
+        "id": "Data di nascita_8",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "CAP_11",
+        "type": "text",
+        "nome": "CAP",
+        "comment": ""
+    },
+    {
+        "id": "CAP_12",
+        "type": "text",
+        "nome": "CAP",
+        "comment": ""
+    },
+    {
+        "id": "Posta Elettronica_8",
+        "type": "text",
+        "nome": "posta elettronica",
+        "comment": ""
+    },
+    {
+        "id": "Nome e Cognome AT",
+        "type": "text",
+        "nome": "Cognome e Nome Altri Tecnici",
+        "comment": ""
+    },
+    {
+        "id": "CAP_13",
+        "type": "text",
+        "nome": "CAP",
+        "comment": ""
+    },
+    {
+        "id": "CAP_14",
+        "type": "text",
+        "nome": "CAP",
+        "comment": ""
+    },
+    {
+        "id": "Data di nascita_9",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "CAP_15",
+        "type": "text",
+        "nome": "CAP",
+        "comment": ""
+    },
+    {
+        "id": "stato_24",
+        "type": "text",
+        "nome": "stato",
+        "comment": ""
+    },
+    {
+        "id": "Indirizzo ditta/azienda_2",
+        "type": "text",
+        "nome": "Indirizzo",
+        "comment": ""
+    },
+    {
+        "id": "Posta Elettronica_9",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "CCIAA_3",
+        "type": "text",
+        "nome": "Sede C.C.I.A.A.",
+        "comment": ""
+    },
+    {
+        "id": "Sede ditta/azienda_3",
+        "type": "text",
+        "nome": "Sede ditta/azienda",
+        "comment": ""
+    },
+    {
+        "id": "Indirizzo ditta/azienda_3",
+        "type": "text",
+        "nome": "Indirizzo",
+        "comment": ""
+    },
+    {
+        "id": "CAP_16",
+        "type": "text",
+        "nome": "CAP",
+        "comment": ""
+    },
+    {
+        "id": "Codice Fiscale del Rappresentante Legale_2",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Data di nascita_10",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Posta Elettronica_10",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "codice impresa CE",
+        "type": "text",
+        "nome": "codice impresa",
+        "comment": ""
+    },
+    {
+        "id": "codice impresa INAIL",
+        "type": "text",
+        "nome": "codice impresa",
+        "comment": ""
+    },
+    {
+        "id": "CCIAA_4",
+        "type": "text",
+        "nome": "Sede CCIAA",
+        "comment": ""
+    },
+    {
+        "id": "Sede ditta/azienda_4",
+        "type": "text",
+        "nome": "Sede ditta/azienda",
+        "comment": ""
+    },
+    {
+        "id": "CAP_17",
+        "type": "text",
+        "nome": "CAP",
+        "comment": ""
+    },
+    {
+        "id": "Data di nascita_11",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "codice impresa CE_2",
+        "type": "text",
+        "nome": "codice impresa",
+        "comment": ""
+    },
+    {
+        "id": "CCIAA_5",
+        "type": "text",
+        "nome": "Sede CCIAA",
+        "comment": ""
+    },
+    {
+        "id": "Sede ditta/azienda_5",
+        "type": "text",
+        "nome": "Sede Impresa",
+        "comment": ""
+    },
+    {
+        "id": "CAP_18",
+        "type": "text",
+        "nome": "CAP",
+        "comment": ""
+    },
+    {
+        "id": "Indirizzo ditta/azienda_4",
+        "type": "text",
+        "nome": "Indirizzo",
+        "comment": ""
+    },
+    {
+        "id": "Indirizzo ditta/azienda_5",
+        "type": "text",
+        "nome": "Indirizzo",
+        "comment": ""
+    },
+    {
+        "id": "Codice Fiscale del Rappresentante Legale_4",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Data di nascita_12",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "codice impresa CE_3",
+        "type": "text",
+        "nome": "codice impresa",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_140",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_136",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_137",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_138",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_139",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_141",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Sede INAIL_2",
+        "type": "text",
+        "nome": "Sede INAIL",
+        "comment": ""
+    },
+    {
+        "id": "codice impresa INAIL_2",
+        "type": "text",
+        "nome": "codice impresa",
+        "comment": ""
+    },
+    {
+        "id": "posizione assicurativa territoriale_2",
+        "type": "text",
+        "nome": "Numero posizione  assicurativa territoriale",
+        "comment": ""
+    },
+    {
+        "id": "Sede INAIL_3",
+        "type": "text",
+        "nome": "Sede INAIL",
+        "comment": ""
+    },
+    {
+        "id": "codice impresa INAIL_3",
+        "type": "text",
+        "nome": "codice impresa",
+        "comment": ""
+    },
+    {
+        "id": "posizione assicurativa territoriale_3",
+        "type": "text",
+        "nome": "Numero posizione  assicurativa territoriale",
+        "comment": ""
+    },
+    {
+        "id": "Pratica edilizia_2",
+        "type": "text",
+        "nome": "pratica edilizia",
+        "comment": ""
+    },
+    {
+        "id": "Data pratica_2",
+        "type": "text",
+        "nome": "Data pratica edilizia",
+        "comment": ""
+    },
+    {
+        "id": "Protocollo_2",
+        "type": "text",
+        "nome": "Numero protocollo",
+        "comment": ""
+    },
+    {
+        "id": "Pratica edilizia_3",
+        "type": "text",
+        "nome": "pratica edilizia",
+        "comment": ""
+    },
+    {
+        "id": "Data pratica_3",
+        "type": "text",
+        "nome": "Data pratica edilizia",
+        "comment": ""
+    },
+    {
+        "id": "Protocollo_3",
+        "type": "text",
+        "nome": "Numero protocollo",
+        "comment": ""
+    },
+    {
+        "id": "Cognome e Nome del Progettista",
+        "type": "text",
+        "nome": "Cognome e Nome del Progettista",
+        "comment": ""
+    },
+    {
+        "id": "Codice Fiscale del Progettista",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Luogo di nascita_5",
+        "type": "text",
+        "nome": "Luogo di nascita",
+        "comment": ""
+    },
+    {
+        "id": "Prov_11",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "stato_9",
+        "type": "text",
+        "nome": "stato",
+        "comment": ""
+    },
+    {
+        "id": "Data di nascita_5",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Luogo di residenza_5",
+        "type": "text",
+        "nome": "Luogo di residenza",
+        "comment": ""
+    },
+    {
+        "id": "Prov_12",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "stato_10",
+        "type": "text",
+        "nome": "stato",
+        "comment": ""
+    },
+    {
+        "id": "Indirizzo_5",
+        "type": "text",
+        "nome": "Indirizzo",
+        "comment": ""
+    },
+    {
+        "id": "n_17",
+        "type": "text",
+        "nome": "numero",
+        "comment": ""
+    },
+    {
+        "id": "CAP_5",
+        "type": "text",
+        "nome": "CAP",
+        "comment": ""
+    },
+    {
+        "id": "Sede Studio",
+        "type": "text",
+        "nome": "Sede Studio",
+        "comment": ""
+    },
+    {
+        "id": "Prov_13",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "stato_11",
+        "type": "text",
+        "nome": "stato",
+        "comment": ""
+    },
+    {
+        "id": "Indirizzo Studio",
+        "type": "text",
+        "nome": "Indirizzo Studio",
+        "comment": ""
+    },
+    {
+        "id": "n_18",
+        "type": "text",
+        "nome": "numero",
+        "comment": ""
+    },
+    {
+        "id": "CAP_6",
+        "type": "text",
+        "nome": "CAP",
+        "comment": ""
+    },
+    {
+        "id": "Ordine/collegio",
+        "type": "text",
+        "nome": "Ordine/collegio",
+        "comment": ""
+    },
+    {
+        "id": "Sede Ordine/collegio",
+        "type": "text",
+        "nome": "Sede Ordine/collegio",
+        "comment": ""
+    },
+    {
+        "id": "Numero Ordine/Collegio",
+        "type": "text",
+        "nome": "Numero Ordine/Collegio",
+        "comment": ""
+    },
+    {
+        "id": "Telefono",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Fax",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Cellulare",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Cognome e Nome del Progettista_2",
+        "type": "text",
+        "nome": "Cognome e Nome del Progettista",
+        "comment": ""
+    },
+    {
+        "id": "Codice Fiscale del Progettista_2",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Luogo di nascita_13",
+        "type": "text",
+        "nome": "Luogo di nascita",
+        "comment": ""
+    },
+    {
+        "id": "Prov_37",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "stato_31",
+        "type": "text",
+        "nome": "stato",
+        "comment": ""
+    },
+    {
+        "id": "stato_32",
+        "type": "text",
+        "nome": "stato",
+        "comment": ""
+    },
+    {
+        "id": "stato_33",
+        "type": "text",
+        "nome": "stato",
+        "comment": ""
+    },
+    {
+        "id": "Prov_38",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Prov_39",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Data di nascita_13",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Luogo di residenza_10",
+        "type": "text",
+        "nome": "Luogo di residenza",
+        "comment": ""
+    },
+    {
+        "id": "Indirizzo_8",
+        "type": "text",
+        "nome": "Indirizzo",
+        "comment": ""
+    },
+    {
+        "id": "Indirizzo_9",
+        "type": "text",
+        "nome": "Indirizzo",
+        "comment": ""
+    },
+    {
+        "id": "Indirizzo_10",
+        "type": "text",
+        "nome": "Indirizzo",
+        "comment": ""
+    },
+    {
+        "id": "n_31",
+        "type": "text",
+        "nome": "numero",
+        "comment": ""
+    },
+    {
+        "id": "n_32",
+        "type": "text",
+        "nome": "numero",
+        "comment": ""
+    },
+    {
+        "id": "Sede Studio_5",
+        "type": "text",
+        "nome": "Sede Studio",
+        "comment": ""
+    },
+    {
+        "id": "Sede Studio_6",
+        "type": "text",
+        "nome": "Sede Studio",
+        "comment": ""
+    },
+    {
+        "id": "Indirizzo Studio_6",
+        "type": "text",
+        "nome": "Indirizzo Studio",
+        "comment": ""
+    },
+    {
+        "id": "CAP_19",
+        "type": "text",
+        "nome": "CAP",
+        "comment": ""
+    },
+    {
+        "id": "CAP_20",
+        "type": "text",
+        "nome": "CAP",
+        "comment": ""
+    },
+    {
+        "id": "Ordine/collegio_6",
+        "type": "text",
+        "nome": "Ordine/collegio",
+        "comment": ""
+    },
+    {
+        "id": "Sede Ordine/collegio_6",
+        "type": "text",
+        "nome": "Sede Ordine/collegio",
+        "comment": ""
+    },
+    {
+        "id": "Numero Ordine/Collegio_6",
+        "type": "text",
+        "nome": "Numero Ordine/Collegio",
+        "comment": ""
+    },
+    {
+        "id": "Posta Elettronica_12",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Telefono_9",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Fax_9",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Cellulare_9",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Posta Elettronica_13",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_142",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_143",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_144",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_145",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_146",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_147",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_148",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_149",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_150",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_151",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_152",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "SLP",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "SC",
+        "type": "text",
+        "nome": "superficie coperta",
+        "comment": ""
+    },
+    {
+        "id": "Volumetria",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "numero piani",
+        "type": "text",
+        "nome": "specificare il numero di piani",
+        "comment": ""
+    },
+    {
+        "id": "Zona PRG",
+        "type": "text",
+        "nome": "Zona PRG",
+        "comment": ""
+    },
+    {
+        "id": "PP",
+        "type": "text",
+        "nome": "Piano Particolareggiato",
+        "comment": ""
+    },
+    {
+        "id": "PR",
+        "type": "text",
+        "nome": "Piano di Recupero",
+        "comment": ""
+    },
+    {
+        "id": "Zona PP",
+        "type": "text",
+        "nome": "Zona Piano Particolareggiato",
+        "comment": ""
+    },
+    {
+        "id": "Zona PR",
+        "type": "text",
+        "nome": "Zona Piano di Recupero",
+        "comment": ""
+    },
+    {
+        "id": "Zona PIP",
+        "type": "text",
+        "nome": "Zona P.I.P",
+        "comment": ""
+    },
+    {
+        "id": "Zona PEEP",
+        "type": "text",
+        "nome": "Zona P.E.E.P.",
+        "comment": ""
+    },
+    {
+        "id": "Zona Altro",
+        "type": "text",
+        "nome": "Altro",
+        "comment": ""
+    },
+    {
+        "id": "Art",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": " PRG",
+        "type": "text",
+        "nome": "ART. PRG",
+        "comment": ""
+    },
+    {
+        "id": " PP",
+        "type": "text",
+        "nome": "ART. Piano Particolareggiato",
+        "comment": ""
+    },
+    {
+        "id": " PR",
+        "type": "text",
+        "nome": "ART. Piano di Recupero",
+        "comment": ""
+    },
+    {
+        "id": " PIP",
+        "type": "text",
+        "nome": "Art. P.I.P",
+        "comment": ""
+    },
+    {
+        "id": " PEEP",
+        "type": "text",
+        "nome": "Art. P.E.E.P.",
+        "comment": ""
+    },
+    {
+        "id": " Altro",
+        "type": "text",
+        "nome": "Altro",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_153",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_154",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_155",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_156",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_157",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_158",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_159",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_160",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_161",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_162",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_166",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_167",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_168",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_163",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_164",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_165",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_169",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_170",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_171",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_172",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_173",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_174",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "riferimento normativa regionale",
+        "type": "text",
+        "nome": "riferimento normativa regionale",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_175",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_176",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_177",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_178",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_179",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_182",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_183",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_180",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_181",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_186",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_187",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_184",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_185",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_188",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_189",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_190",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_191",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_192",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_193",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_194",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_195",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_196",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Ente Autorizzazione Scavo",
+        "type": "text",
+        "nome": "comprensivo dell\u2019assenso al Piano di Utilizzo dei materiali da scavo, rilasciato",
+        "comment": ""
+    },
+    {
+        "id": "protocollo",
+        "type": "text",
+        "nome": "prot",
+        "comment": ""
+    },
+    {
+        "id": "Data 8",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "2",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "1",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "1",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_197",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_199",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_200",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_198",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_201",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_202",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_203",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_207",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_204",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_205",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_206",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_208",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_209",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_210",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Protocollo VVFF",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_211",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_212",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_213",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_214",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_215",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_216",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_217",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_220",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_218",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_219",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_221",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_222",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_225",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "protocollo variante",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Data VVFF",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Data variante",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_226",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_227",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_223",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_224",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_228",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_229",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_230",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_233",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_231",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_232",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_234",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_235",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_236",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_238",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_239",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_237",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_241",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_242",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_243",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_244",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_245",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_246",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_247",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_248",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_249",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_240",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_251",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_252",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_253",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_254",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_255",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_256",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_257",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_250",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_258",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_259",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_261",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_262",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_263",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_260",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_264",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_266",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_267",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_268",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_269",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_270",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_265",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "specificare",
+        "type": "text",
+        "nome": "specificare",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_272",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_273",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_271",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_274",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_275",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_276",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_277",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_278",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_279",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_281",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_280",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Check Box_282",
+        "type": "checkox",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "specificare_2",
+        "type": "text",
+        "nome": "specificare",
+        "comment": ""
+    },
+    {
+        "id": "specificare_3",
+        "type": "text",
+        "nome": "specificare",
+        "comment": ""
+    },
+    {
+        "id": "Firma Progettista",
+        "type": "text",
+        "nome": "Firma Progettista",
+        "comment": ""
+    },
+    {
+        "id": "Data e Luogo",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Data e Luogo_2",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "descrizione",
+        "type": "text",
+        "nome": "descrizione",
+        "comment": ""
+    },
+    {
+        "id": "Reset",
+        "type": "checkox",
+        "nome": "Clicca qui per effettuare il RESET di tutti i campi del modulo. Non visualizzabile in fase di stampa.",
+        "comment": ""
+    },
+    {
+        "id": "descrizione lavori_2",
+        "type": "text",
+        "nome": "descrizione lavori (max 200 caratteri)",
+        "comment": ""
+    },
+    {
+        "id": "Indirizzo_6",
+        "type": "text",
+        "nome": "Indirizzo",
+        "comment": ""
+    },
+    {
+        "id": "n_19",
+        "type": "text",
+        "nome": "numero",
+        "comment": ""
+    },
+    {
+        "id": "CAP_7",
+        "type": "text",
+        "nome": "CAP",
+        "comment": ""
+    },
+    {
+        "id": "Sede Studio_2",
+        "type": "text",
+        "nome": "Sede Studio",
+        "comment": ""
+    },
+    {
+        "id": "Prov_16",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "stato_14",
+        "type": "text",
+        "nome": "stato",
+        "comment": ""
+    },
+    {
+        "id": "Indirizzo Studio_2",
+        "type": "text",
+        "nome": "Indirizzo Studio",
+        "comment": ""
+    },
+    {
+        "id": "n_20",
+        "type": "text",
+        "nome": "numero",
+        "comment": ""
+    },
+    {
+        "id": "CAP_8",
+        "type": "text",
+        "nome": "CAP",
+        "comment": ""
+    },
+    {
+        "id": "Ordine/collegio_2",
+        "type": "text",
+        "nome": "Ordine/colleggio",
+        "comment": ""
+    },
+    {
+        "id": "Sede Ordine/collegio_2",
+        "type": "text",
+        "nome": "Sede Ordine/collegio",
+        "comment": ""
+    },
+    {
+        "id": "Numero Ordine/Collegio_2",
+        "type": "text",
+        "nome": "Numero Ordine/Collegio",
+        "comment": ""
+    },
+    {
+        "id": "Telefono_2",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Fax_2",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Cellulare_2",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Posta Elettronica_6",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Telefono_7",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Fax_7",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Posta Elettronica_11",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Cellulare_7",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "stato_28",
+        "type": "text",
+        "nome": "stato",
+        "comment": ""
+    },
+    {
+        "id": "Codice Fiscale del Rappresentante Legale_3",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Prov_33",
+        "type": "text",
+        "nome": "",
+        "comment": ""
+    },
+    {
+        "id": "Luogo di nascita_11",
+        "type": "text",
+        "nome": "Luogo di nascita",
+        "comment": ""
+    },
+    {
+        "id": "descrizione intervento",
+        "type": "text",
+        "nome": "descrizione intervento",
+        "comment": ""
+    }
+]

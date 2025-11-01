@@ -1,0 +1,280 @@
+{
+  "template_id": "Permesso di costruire",
+  "name": "Permesso di costruire",
+  "description": "Modello per la richiesta di permesso di costruire",
+  "file_key": "Permesso di Costruire.pdf",
+  "url": "https://moduli-edilizia.s3.us-east-1.amazonaws.com/Permesso+di+Costruire.pdf",
+  "schema": [
+    {
+      "section": "Dati del Titolare",
+      "order": 1,
+      "fields": [
+        {
+          "id": "Nome e Cognome del Titolare",
+          "type": "text",
+          "nome": "Nome e Cognome del Titolare",
+          "comment": "Name and Surname of the Holder"
+        },
+        {
+          "id": "Codice Fiscale del Titolare",
+          "type": "text",
+          "nome": "Codice Fiscale del Titolare",
+          "comment": "Codice fiscale del Titolare"
+        },
+        {
+          "id": "Luogo di nascita",
+          "type": "text",
+          "nome": "Luogo di nascita",
+          "comment": "luogo di nascita del Titolare"
+        },
+        {
+          "id": "Prov_1",
+          "type": "text",
+          "nome": "Provincia di nascita",
+          "comment": "provincia di nascita del Titolare"
+        },
+        {
+          "id": "Stato_1",
+          "type": "text",
+          "nome": "Stato_1",
+          "comment": "stato di nascita del Titolare"
+        },
+        {
+          "id": "Data di nascita",
+          "type": "text",
+          "nome": "Formato ggmmaaaa",
+          "comment": "Data di nascita del Titolare"
+        },
+        {
+          "id": "Luogo di residenza",
+          "type": "text",
+          "nome": "Luogo di residenza",
+          "comment": "Comune di residenza del Titolare"
+        },
+        {
+          "id": "Prov_2",
+          "type": "text",
+          "nome": "Provincia di residenza",
+          "comment": "Provincia di residenza del titolare in formato ISO 3166-2"
+        },
+        {
+          "id": "Stato_2",
+          "type": "text",
+          "nome": "Stato_2",
+          "comment": "stato di nascita del Titolare"
+        },
+
+        {
+          "id": "Indirizzo del Titolare",
+          "type": "text",
+          "nome": "Indirizzo del Titolare",
+          "comment": "Indirizzo di residenza del Titolare senza numero civico"
+        },
+        {
+          "id": "Numero civico",
+          "type": "text",
+          "nome": "Numero civico",
+          "comment": "Numero civico dell'indirizzo di residenza del Titolare"
+        },
+        {
+          "id": "CAP",
+          "type": "text",
+          "nome": "CAP",
+          "comment": "Codice postale dell'indirizzo di residenza del Titolare",
+          "length": 5
+        },
+        {
+          "id": "Posta Elettronica",
+          "type": "text",
+          "nome": "PEC/Posta Elettronica",
+          "comment": "Indirizzo di posta elettronica del Titolare"
+        },
+
+        {
+          "id": "Telefono fisso/cellulare",
+          "type": "text",
+          "nome": "Telefono fisso/cellulare",
+          "comment": "Numero di telefono fisso o cellulare del Titolare"
+        }
+      ]
+    },
+    {
+      "section": "Dati della ditta/azienda",
+      "order": 2,
+      "fields": [
+        {
+          "id": "Mansione",
+          "type": "text",
+          "nome": "Specificare la mansione all'interno della ditta/azienda",
+          "comment": "Mansione del Titolare all'interno della ditta/azienda"
+        },
+        {
+          "id": "Nome ditta/azienda",
+          "type": "text",
+          "nome": "Nome ditta/azienda",
+          "comment": "Nome della ditta o azienda"
+        },
+        {
+          "id": "IVA della ditta/azienda",
+          "type": "text",
+          "nome": "C.F./P.IVA della ditta/azienda",
+          "comment": "Codice Fiscale o Partita IVA della ditta o azienda"
+        },
+        {
+          "id": "CCIAA",
+          "type": "text",
+          "nome": "specificare il luogo della C.C.I.A.A. cui la ditta/azienda \u00e8 iscritta",
+          "comment": "Camera di Commercio, Industria, Artigianato e Agricoltura (CCIAA) della ditta/azienda"
+        },
+        {
+          "id": "Prov_3",
+          "type": "text",
+          "nome": "",
+          "comment": "Provincia della CCIAA"
+        },
+        {
+          "id": "Numero",
+          "type": "text",
+          "nome": "",
+          "comment": "Numero di iscrizione alla CCIAA della ditta/azienda"
+        },
+        {
+          "id": "Sede ditta/azienda",
+          "type": "text",
+          "nome": "Sede ditta/azienda",
+          "comment": "Sede legale della ditta o azienda"
+        },
+
+        {
+          "id": "Prov_4",
+          "type": "text",
+          "nome": "",
+          "comment": "Provincia della sede legale della ditta/azienda"
+        },
+
+        {
+          "id": "Indirizzo ditta/azienda",
+          "type": "text",
+          "nome": "Indirizzo ditta/azienda",
+          "comment": "Indirizzo della sede legale della ditta o azienda senza numero civico"
+        },
+
+        {
+          "id": "Pec/Posta Elettronica ditta",
+          "type": "text",
+          "nome": "Pec/Posta Elettronica ditta",
+          "comment": "Indirizzo di posta elettronica certificata (PEC) della ditta o azienda"
+        },
+        {
+          "id": "Telefono fisso/cellulare ditta",
+          "type": "text",
+          "nome": "Telefono fisso/cellulare ditta",
+          "comment": "Numero di telefono fisso o cellulare della ditta o azienda"
+        },
+        {
+          "id": "CAP_ditta",
+          "type": "text",
+          "nome": "CAP",
+          "comment": "Codice postale della sede legale della ditta o azienda",
+          "length": 5
+        }
+      ]
+    },
+
+    {
+      "section": "Dati dell'Immobile",
+      "order": 3,
+      "fields": [
+        {
+          "id": "Ubicazione immobile",
+          "type": "text",
+          "nome": "",
+          "comment": "Ubicazione dell'immobile oggetto della pratica edilizia"
+        },
+
+        {
+          "id": "n_5",
+          "type": "text",
+          "nome": "numero civico",
+          "comment": "Numero civico dell'immobile"
+        },
+        {
+          "id": "scala",
+          "type": "text",
+          "nome": "scala",
+          "comment": "Scala dell'immobile, se presente"
+        },
+        {
+          "id": "piano",
+          "type": "text",
+          "nome": "piano",
+          "comment": "Piano dell'immobile, se presente"
+        },
+        {
+          "id": "interno",
+          "type": "text",
+          "nome": "interno",
+          "comment": "Interno dell'immobile, se presente"
+        },
+
+        {
+          "id": "CAP_immobile",
+          "type": "text",
+          "nome": "CAP",
+          "comment": "Codice postale dell'immobile",
+          "length": 5
+        },
+        {
+          "id": "numero foglio",
+          "type": "text",
+          "nome": "numero foglio",
+          "comment": "Numero del foglio catastale dell'immobile"
+        },
+        {
+          "id": "mappa",
+          "type": "text",
+          "nome": "mappa",
+          "comment": "Mappa catastale dell'immobile"
+        },
+        {
+          "id": "sub",
+          "type": "text",
+          "nome": "sub",
+          "comment": "Subalterno catastale dell'immobile"
+        },
+
+        {
+          "id": "sezione",
+          "type": "text",
+          "nome": "sezione",
+          "comment": "Sezione catastale dell'immobile"
+        },
+        {
+          "id": "sezione urbana",
+          "type": "text",
+          "nome": "sezione urbana",
+          "comment": "Sezione urbana dell'immobile"
+        },
+
+        {
+          "id": "Destinazione d'uso",
+          "type": "text",
+          "nome": "Destinazione d'uso",
+          "comment": "Destinazione d'uso dell'immobile"
+        },
+        {
+          "id": "Check Box_17",
+          "type": "checkox",
+          "nome": "Fabbricati",
+          "comment": "True for buildings"
+        },
+        {
+          "id": "Check Box_18",
+          "type": "checkox",
+          "nome": "Terreni",
+          "comment": "True for land"
+        }
+      ]
+    }
+  ]
+}

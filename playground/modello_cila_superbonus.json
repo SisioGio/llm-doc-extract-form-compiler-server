@@ -1,0 +1,158 @@
+{
+    "dati_del_titolare":{
+        "undefined":{
+            "nome":"Cognome e Nome",
+            "type":"string",
+            "value":null
+        },
+        "CF1":{
+            "nome":"Codice Fiscale",
+            "type":"string",
+            "value":null
+        },
+        "undefined_2":{
+            "nome":"Nato/a a",
+            "type":"string",
+            "value":null
+        },
+        "pr1":{
+            "nome":"Provincia di nascita",
+            "type":"string",
+            "value":null,
+            "length":2,
+            "comment":"Provincia di nascita in formato ISO 3166-2"
+        },
+        "undefined_3":{
+            "nome":"Stato di nascita",
+            "type":"string",
+            "value":null
+        },
+        "nato il 1":{
+            "nome":"Data di nascita",
+            "type":"date",
+            "value":null,
+            "format":"dd/mm/yyyy"
+        },
+
+        "residente in":{
+            "nome":"Comune di residenza",
+            "type":"string",
+            "value":null
+        }
+        ,
+        "pr2":{
+            "nome":"Provincia di residenza",
+            "type":"string",
+            "value":null,
+            "comment":"Provincia di nascita in formato ISO 3166-2"
+        }
+        ,
+        "Stato":{
+            "nome":"Stato di residenza",
+            "type":"string",
+            "value":null,
+            "comment":"Nome dello stato di residenza"
+        },
+        "undefined_4":{
+            "nome":"Indirizzo di residenza",
+            "type":"string",
+            "value":null,
+            "comment":"Only street name without number"
+        },
+        "n":{
+            "nome":"Numero civico",
+            "type":"string",
+            "value":null
+        },
+        "cap1":{
+            "nome":"Codice Postale",
+            "type":"string",
+            "value":null,
+            "format":"#####",
+            "length":5
+        },
+        "elettronica":{
+            "nome":"Indirizzo di posta elettronica",
+            "type":"string",
+            "value":null
+            
+        },
+        "Telefono fisso":{
+            "nome":"Telefono fisso",
+            "type":"string",
+            "value":null
+            
+        }
+
+    },
+
+    "dati_del_condomio":{
+        "Amministratore Rappresentante legale etc":{
+            "nome":"In Qualità di",
+            "type":"string",
+            "value":null
+        },
+        "undefined_5":{
+            "nome":"Del conomio/ente/ONLUS/altro soggetto",
+            "type":"string",
+            "value":null
+        },
+        "CF2":{
+            "nome":"Codice Fiscale/Partita IVA",
+            "type":"string",
+            "value":null
+        },
+        "undefined_6":{
+            "nome":"Con sede in",
+            "type":"string",
+            "value":null,
+            "comment":"Comune di sede legale"
+        },
+        "pr2":{
+            "nome":"Provincia di sede legale",
+            "type":"string",
+            "value":null,
+            "comment":"Provincia di sede legale"
+        },
+        "indirizzo":{
+            "nome":"Indirizzo sede legale",
+            "type":"string",
+            "value":null,
+            "comment":"Indirizzo di sede legale"
+        },
+        "undefined_7":{
+            "nome":"PEC/Posta elettronica certificata",
+            "type":"email",
+            "value":null
+        },
+        "cap2":{
+            "nome":"Codice Postale sede legale",
+            "type":"string",
+            "value":null
+        },
+        "Telefono fisso  cellulare":{
+            "nome":"Telefono sede legale",
+            "type":"string",
+            "value":null,
+            "comment":"Telefono sede legale"
+        }
+
+
+    },
+      "dati_del_procuratore":{
+        "Cognome":{
+            "nome":"Cognome",
+            "type":"string",
+            "value":null
+        },
+        "Nome":{
+            "nome":"Nome",
+            "type":"string",
+            "value":null
+        }
+
+
+    }
+
+
+}

@@ -1,0 +1,149 @@
+AWSTemplateFormatVersion: '2010-09-09'
+Transform: AWS::Serverless-2016-10-31
+Description: >
+  architetto-template
+
+Resources:
+
+  DocumentsBucket:
+    Type: AWS::S3::Bucket
+
+
+  TemplatesTable:
+    Type: AWS::DynamoDB::Table
+    Properties:
+      AttributeDefinitions:
+        - AttributeName: template_id
+          AttributeType: S
+      KeySchema:
+        - AttributeName: template_id
+          KeyType: HASH
+      
+      BillingMode: PAY_PER_REQUEST
+
+  DocumentsTable:
+    Type: AWS::DynamoDB::Table
+    Properties:
+      AttributeDefinitions:
+        - AttributeName: document_id
+          AttributeType: S
+        - AttributeName: template_id
+          AttributeType: S
+        
+      KeySchema:
+        - AttributeName: document_id
+          KeyType: HASH
+        - AttributeName: template_id
+          KeyType: RANGE
+      BillingMode: PAY_PER_REQUEST
+
+  AttachmentsTable:
+    Type: AWS::DynamoDB::Table
+    Properties:
+      AttributeDefinitions:
+        - AttributeName: document_id
+          AttributeType: S
+        - AttributeName: attachment_id
+          AttributeType: S
+        
+      KeySchema:
+        - AttributeName: document_id
+          KeyType: HASH
+        - AttributeName: attachment_id
+          KeyType: RANGE
+      BillingMode: PAY_PER_REQUEST
+
+
+  Functions:
+    Type: AWS::Serverless::Function
+    Properties:
+      Handler: app.lambda_handler
+      Runtime: python3.8
+      CodeUri: src/agent/
+      Role: !GetAtt LambdaExecutionRole.Arn
+      MemorySize: 512
+      Timeout: 30
+      Environment:
+        Variables:
+          TEMPLATES_TABLE: !Ref TemplatesTable
+          DOCUMENTS_TABLE: !Ref DocumentsTable
+          ATTACHMENTS_TABLE: !Ref AttachmentsTable
+          TEMPLATES_BUCKET: "moduli-edilizia"
+          DOCUMENTS_BUCKET: !Ref DocumentsBucket
+
+      Events:
+        StartApi:
+          Type: Api
+          Properties:
+            RestApiId: !Ref ApiGateway
+            Path: /architetto/api/{proxy+}
+            Method: ANY
+
+  # API Gateway for Lambda Functions (provides endpoints)
+  ApiGateway:
+    Type: AWS::Serverless::Api
+    Properties:
+      Name: ArchitettoBackendAPI
+      Description: Template API for Architetti
+      StageName: prod
+      Cors:
+        AllowMethods: "'GET,POST,PUT,DELETE,OPTIONS'"
+        AllowHeaders: "'Content-Type,X-Amz-Date,Authorization,X-Api-Key,X-Amz-Security-Token'"
+        AllowOrigin: "'*'"
+      Auth:
+        Authorizers:
+          
+
+  LambdaExecutionRole:
+    Type: AWS::IAM::Role
+    Properties:
+      AssumeRolePolicyDocument:
+        Version: "2012-10-17"
+        Statement:
+          - Effect: Allow
+            Principal:
+              Service: 
+                - lambda.amazonaws.com
+            Action: 
+              - sts:AssumeRole
+      Policies:
+        - PolicyName: LambdaBedrockDynamoDBPolicy
+          PolicyDocument:
+            Version: "2012-10-17"
+            Statement:
+              - Effect: Allow
+                Action:
+                  - "dynamodb:PutItem"
+                  - "dynamodb:GetItem"
+                  - "dynamodb:UpdateItem"
+                  - "dynamodb:Query"
+                  - "dynamodb:Scan"
+                  - "dynamodb:DeleteItem"
+                Resource:
+                 
+                  - !GetAtt TemplatesTable.Arn
+                  - !GetAtt DocumentsTable.Arn
+                  - !GetAtt AttachmentsTable.Arn
+              - Effect: Allow
+                Action:
+                  - "logs:CreateLogGroup"
+                  - "logs:CreateLogStream"
+                  - "logs:PutLogEvents"
+                  - "ses:SendEmail"
+                  - "ses:SendRawEmail"
+                Resource: "*"
+              - Effect: Allow
+                Action:
+                  - "s3:*"
+                  
+                Resource: !Sub "*"
+              - Effect: Allow
+                Action:
+                  - "bedrock:*"
+                Resource: !Sub "*"
+
+            
+Outputs:
+  ApiUrl:
+    Description: "API Gateway URL"
+    Value: !Sub "https://${ApiGateway}.execute-api.${AWS::Region}.amazonaws.com/prod"
